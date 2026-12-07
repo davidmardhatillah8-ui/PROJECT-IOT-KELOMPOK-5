@@ -1,0 +1,6 @@
+# Mengabaikan kredensial NodeMCU
+/nodemcu_esp8266/secrets.h
+
+# Mengabaikan file konfigurasi rahasia
+.env
+config.h
