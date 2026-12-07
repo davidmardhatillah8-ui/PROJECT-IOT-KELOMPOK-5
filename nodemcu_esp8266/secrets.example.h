@@ -1,0 +1,11 @@
+
+#ifndef SECRETS_H
+#define SECRETS_H
+
+#define BLYNK_TEMPLATE_ID "ISI_TEMPLATE_ID"
+#define BLYNK_AUTH_TOKEN "ISI_TOKEN_BLYNK"
+
+#define WIFI_SSID "NAMA_WIFI"
+#define WIFI_PASS "PASSWORD_WIFI"
+
+#endif
